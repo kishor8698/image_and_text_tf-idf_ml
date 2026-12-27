@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+
+Data/
+venv/
+prmt.ignore.avoid
+
+# Output files
+outputs/
